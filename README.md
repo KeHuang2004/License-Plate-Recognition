@@ -1,5 +1,7 @@
 # License Plate Recognition
 
+**English** · [简体中文](README.zh.md)
+
 A Chinese license plate recognition pipeline that runs on a desktop or a Raspberry Pi. It finds the plate with a YOLO detector, straightens it, and reads the characters with PaddleOCR.
 
 ## How it works
