@@ -1,7 +1,5 @@
 # License Plate Recognition
 
-**English** · [简体中文](README.zh.md)
-
 A Chinese license plate recognition pipeline that runs on a desktop or a Raspberry Pi. It finds the plate with a YOLO detector, straightens it, and reads the characters with PaddleOCR.
 
 ## How it works
@@ -72,4 +70,4 @@ pip install picamera
 python UI.py
 ```
 
-Click **选择文件** to load an image or **拍照** to take a photo, then **识别车牌** to recognize the plate.
+Use the buttons to load an image file or take a photo with the camera, then run recognition. The result appears in the window.
